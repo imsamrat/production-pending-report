@@ -3,7 +3,7 @@ name: Daily Production Pending Report
 on:
   schedule:
     # 1:47 AM Dhaka Time = 19:47 UTC
-    - cron: "47 1 * * *"
+    - cron: "47 15 * * *"
       timezone: "Asia/Dhaka"
   workflow_dispatch: # Allow manual trigger
 
